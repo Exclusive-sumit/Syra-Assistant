@@ -202,7 +202,7 @@ It is held in memory only, deliberately: writing it to disk would make a fresh l
 ## ⚡ Quick Start
 
 ```bash
-git clone no
+git clone https://github.com/Exclusive-sumit/Syra-Assistant
 cd Exclusive-sumit
 python setup.py        # installs deps for YOUR OS + the browser automation engine
 python main.py
@@ -287,8 +287,4 @@ Licensed under **[Creative Commons BY-NC 4.0](https://creativecommons.org/licens
 
 Engineered by a developer building a real-world JARVIS-style assistant.
 ⭐ **Star the repository to support the journey to Mark 100.**
-
-| Platform | Link |
-| --- | --- |
-| YouTube | Sensa ai
-| Instagram | no
+Developed by Exclusive-sumit
