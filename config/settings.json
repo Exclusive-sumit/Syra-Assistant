@@ -1,0 +1,33 @@
+{
+  "theme": "cyan",
+  "lang": "hi",
+  "wake_word": true,
+  "global_hotkey": "ctrl+alt+j",
+  "minimize_to_tray": true,
+  "proactive": {
+    "monitoring_enabled": false,
+    "monitor_interval_secs": 10,
+    "battery_low_threshold": 20,
+    "battery_critical_threshold": 10,
+    "battery_full_alert": true,
+    "cpu_threshold": 90.0,
+    "cpu_streak": 3,
+    "ram_threshold": 90.0,
+    "disk_threshold": 90.0,
+    "temp_threshold": 85.0,
+    "internet_alerts_enabled": true,
+    "alert_cooldown_secs": 300,
+    "desktop_notifications_enabled": true,
+    "voice_announcements_enabled": true,
+    "quiet_hours_enabled": false,
+    "quiet_hours_start": "23:00",
+    "quiet_hours_end": "07:00",
+    "quiet_hours_allow_critical": true,
+    "min_priority": "LOW"
+  },
+  "mic_control": {
+    "hotkey_enabled": true,
+    "hotkey": "ctrl+alt+m",
+    "voice_feedback": true
+  }
+}
